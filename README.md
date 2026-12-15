@@ -1,4 +1,4 @@
-# e2e-app
+GITHUB SIDE heading
 
 A Cordis app on Node, scaffolded by `acrylblends init`. TypeScript, run by Node with no build step. Every part is a
 Cordis plugin.
