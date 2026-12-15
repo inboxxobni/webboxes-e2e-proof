@@ -27,3 +27,4 @@ Set `ACRYLBLENDS_HOME` to keep data elsewhere, and `ACRYLBLENDS_PORT` to choose 
 
 Throwaway app for the WebBoxes end-to-end proof (2026-12-15). Safe to delete.
 SECOND VERSION pushed after the box was made
+third line
