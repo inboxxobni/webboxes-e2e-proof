@@ -24,3 +24,5 @@ it holds a secret, and refuses to push a private app (anything but `visibility: 
 remote.
 
 Set `ACRYLBLENDS_HOME` to keep data elsewhere, and `ACRYLBLENDS_PORT` to choose the first port tried.
+
+Throwaway app for the WebBoxes end-to-end proof (2026-12-15). Safe to delete.
